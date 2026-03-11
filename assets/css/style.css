@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+:root{
+    --brand-primary:#1FA2E0;
+    --brand-secondary:#0F6FA8;
+    --brand-dark:#061E36;
+    --brand-light:#E6E6E6;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:radial-gradient(circle at center,#0b2a46,#030b14);
+    color:white;
+    overflow:hidden;
+}
+
+/* container */
+
+.container{
+    text-align:center;
+}
+
+/* logo */
+
+.logo{
+    width:220px;
+    animation:devFloat 4s ease-in-out infinite;
+}
+
+/* developer float */
+
+@keyframes devFloat{
+
+    0%{
+        transform:translateY(0px);
+        filter:drop-shadow(0 0 5px #1FA2E0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+        filter:
+        drop-shadow(0 0 10px #1FA2E0)
+        drop-shadow(0 0 25px #1FA2E0);
+    }
+
+    100%{
+        transform:translateY(0px);
+        filter:drop-shadow(0 0 5px #1FA2E0);
+    }
+
+}
+
+/* typing text */
+
+.dev-text{
+
+    margin-top:35px;
+    font-size:20px;
+    letter-spacing:3px;
+
+    white-space:nowrap;
+    overflow:hidden;
+
+    border-right:3px solid #1FA2E0;
+
+    width:0;
+
+    animation:
+    typing 3s steps(20,end) forwards,
+    blink 1s infinite;
+
+}
+
+/* typing animation */
+
+@keyframes typing{
+
+    from{width:0}
+
+    to{width:220px}
+
+}
+
+/* cursor blink */
+
+@keyframes blink{
+
+    0%{border-color:transparent}
+    50%{border-color:#1FA2E0}
+    100%{border-color:transparent}
+
+}
+
+/* subtitle */
+
+.subtitle{
+
+    margin-top:15px;
+    font-size:14px;
+    letter-spacing:4px;
+    color:#9fdcff;
+    opacity:0.8;
+
+}
